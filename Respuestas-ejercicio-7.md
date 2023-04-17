@@ -1,0 +1,4 @@
+Respuestas tp3
+
+7- La diferencia entre memoria dinámica y memoria estática es que la primera se asigna en tiempo de ejecución, la información se almacena de manera aleatoria, se puede no conocer el tamaño de la variable y debe ser liberada por el programador. Mientras que, por otro lado, la memoria estática se asigna una vez que se llama a la función, la información se almacena de manera secuencial, se accede a ella mas rápidamente y se libera una vez que la función deja de ejecutarse.
+Se debe usar la memoria dinámica cuando se quiere asignar el tamaño de una variable durante tiempo de ejecución, por ejemplo el tamaño de un arreglo. Y se debe usar la memoria estática cuando se quieren realizar operaciones locales, es decir dentro de la función, que necesiten un acceso rápido.
